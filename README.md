@@ -1,15 +1,23 @@
-# Altium STM32 Hardware
+# Altium STM32
 
-Altium Designer project space for the hardware associated with the [STM32 Self-Test Console](https://github.com/Whilemyguitargentlyweeps13/STM32-Self-Test-Console).
+Altium Designer project for STM32 hardware.
 
-The companion firmware currently targets the **NUCLEO-F401RE** development board with an **STM32F401RE** MCU. It exercises UART communication, GPIO, timers, ADC sampling with DMA, and watchdog/reset diagnostics. The host console communicates over **USART2** through the board's ST-LINK virtual COM port at **115200 baud, 8-N-1**.
+## Project files
 
-## Repository contents
+- `Altium_STM32.PrjPcb` — Altium PCB project.
+- `Altium_STM32.PrjPcbStructure` — project sheet structure.
+- `Altium_STM32_schematic.SchDoc` — schematic.
+- `altium_STM32.PcbDoc` — PCB layout.
+- `CAMtastic1.Cam` — CAMtastic document referenced by the project.
 
-This repository is newly initialized. No Altium schematic, PCB, library, or manufacturing files have been added yet. When available, the design sources can be opened in Altium Designer from the project file (`.PrjPcb`).
+## Related firmware
 
-## Firmware and hardware context
+The companion [STM32 Self-Test Console](https://github.com/Whilemyguitargentlyweeps13/STM32-Self-Test-Console) currently targets the NUCLEO-F401RE (STM32F401RE). Its firmware exercises UART, GPIO, timers, ADC with DMA, and watchdog/reset diagnostics.
 
-The companion firmware uses the NUCLEO-F401RE's onboard LED on **PA5** and user button on **PC13**. The current project context is documented in the [firmware repository README](https://github.com/Whilemyguitargentlyweeps13/STM32-Self-Test-Console#readme).
+## External library references
 
-This repository will hold the Altium design assets as the hardware design develops.
+The project file references `Schematic-Lib-PhilsLab.SchLib` and `Footprint-Lib-PhilsLab.PcbLib`. These libraries were not present in the supplied archive, so they are not included here. If Altium reports unresolved library references, install the libraries and relink them in the project.
+
+## Manufacturing outputs
+
+The supplied archive also contained BOM, pick-and-place, and Gerber outputs dated 2025-10-05. The PCB document is dated 2026-11-01, so those older outputs were left out to avoid treating them as current. Regenerate manufacturing outputs from the current PCB before fabrication.
