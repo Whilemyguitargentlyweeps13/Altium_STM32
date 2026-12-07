@@ -6,7 +6,7 @@ The companion firmware currently targets the **NUCLEO-F401RE** development board
 
 ## Repository contents
 
-This repository is newly initialized. No Altium schematic, PCB, library, or manufacturing files have been added yet. When available, the design sources can be opened in Altium Designer from the project file (\`.PrjPcb\`).
+This repository is newly initialized. No Altium schematic, PCB, library, or manufacturing files have been added yet. When available, the design sources can be opened in Altium Designer from the project file (`.PrjPcb`).
 
 ## Firmware and hardware context
 
